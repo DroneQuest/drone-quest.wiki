@@ -1,6 +1,6 @@
 As a team we agree to work in the following ways.
 
-*A new branch will be created for each feature that we create.
+* A new branch will be created for each feature that we create.
 *All features will be merged to dev branch
 *When approved by the team, dev will merge to master once demonstrated that it works.
 *We'll meet daily to discuss what we are working on that day.
