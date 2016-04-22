@@ -9,4 +9,4 @@ As a team we agree to work in the following ways.
 * When you've finished a feature make a pull request.
 * No pull requests will be merged until reviewed by someone who did not work on that feature.
 
-- Written by Norton Pengra
+Written by Norton Pengra
