@@ -22,6 +22,7 @@
 - Turn Right (0B)
 - Reset (0C)
 - Trim (Level) (0D)
-- Set Speed (0E)
+- Increase Speed (0E)
+- Decrease Speed (0F) (capped at 1.0)
 - Halt (Terminate communication) (10)
 - Ping (11)
