@@ -2,7 +2,8 @@
 
 - Drone Server will run on port 3000
 - Instructions will be passed as bytestrings
-- Instructions will specify `keydown` or `keyup` event as well as the command ID (not the key ID).
+- Instructions will specify `keydown` event as well as the command ID (not the key ID).
+- Any `keyup` event will signal the drone to hover
 - Drone Server will return `OK` or an error code depending on drone status.
 
 
