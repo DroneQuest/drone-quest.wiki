@@ -39,3 +39,7 @@ If a command is successful, the server will return a `200 OK` response with json
 }```
 
 There is more information that is sent back that can be found [here](http://web.mit.edu/tinali/www/ARDrone_Developer_Guide.pdf)
+
+## Drone navdata
+
+At any time, a user can hit [127.0.0.1:3000/navdata](http://127.0.0.1:3000/navdata) to see the `200 OK` JSON response from any of the valid /do/<command>s. The format is still the same.
