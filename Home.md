@@ -20,7 +20,7 @@ C:\Users\you> pip install .
 C:\Users\you> runapp.bat
 ```
 
-3. Point an http post request to [127.0.0.1:3000/do/<command>](http://127.0.0.1:3000/do/takeoff) to instruct the drone.
+Point an http post request to [127.0.0.1:3000/do/<command>](http://127.0.0.1:3000/do/takeoff) to instruct the drone.
 
 ### Cool, what are your API endpoints?
 Check out our [API Endpoints Wiki Page](https://github.com/DroneQuest/drone-quest/wiki/API-Endpoints)
