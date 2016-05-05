@@ -17,5 +17,6 @@ All instructions sent to the drone are done through http post requests to `http:
 - turn_left
 - turn_right
 
+A call to any of these commands would look like: `curl POST http://127.0.0.1:3000/do/takeoff`
 ### /do/<command> API Endpoint Behavior
 If a command is successful, the server will return a `200 OK` response with json containing all the related fields to the drone's current status.
