@@ -25,7 +25,8 @@ If a command is successful, the server will return a `200 OK` response with json
 ### `200 OK` Response Json
 200 OKs will respond with the following JSON template:
 
-```{
+```
+{
   "0": {
     "vy": Velocity along Y Axis, 
     ...
@@ -36,7 +37,8 @@ If a command is successful, the server will return a `200 OK` response with json
     "vx": Velocity along X Axis, 
     "vz": Velocity along Z Axis, 
   } ...
-}```
+}
+```
 
 There is more information that is sent back that can be found [here](http://web.mit.edu/tinali/www/ARDrone_Developer_Guide.pdf)
 
