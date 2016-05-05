@@ -1,0 +1,37 @@
+# Leap Motion Documentation
+
+### LEAP Motion Control
+EXPLAIN LEAP
+
+### Virtual Environment
+You will first need to set up a virtual environment to install the dependencies that this project requires. You can then run ```pip install -r requirements.txt```. This will automatically install all the python dependencies.  
+
+### Repository
+The public Drone Quest github organization is located here:
+- https://github.com/DroneQuest
+
+### Launch Server
+Once you have connected your drone to the wifi, you can start the server that connect to the drone by running the following commands. 
+
+- Mac OSX:
+```
+$ pip install .
+$ ./runapp.sh
+```
+
+- Windows Systems:
+```
+$ ./runapp.sh
+```
+
+Expected Result:
+```
+Bottle v0.12.9 server starting up (using WSGIRefServer())...
+Listening on http://127.0.0.1:3000/
+Hit Ctrl-C to quit.
+```
+
+### Connect the Drone to the Controller
+We will now connect the Leap Controller to the server that we have just started. Start by first opening a separate terminal and going back to the drone-quest/ directory.
+
+
