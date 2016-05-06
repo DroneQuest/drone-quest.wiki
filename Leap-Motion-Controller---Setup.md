@@ -12,8 +12,8 @@ The public DroneQuest github organization is located [here](https://github.com/D
 ### Launch Server
 Once you have connected your drone to the wifi, you can start the server that connect to the drone by running the following commands. 
 ```
-$ pip install .
-$ droneserve
+../drone-quest$ pip install .
+../drone-quest$ droneserve
 ```
 
 Expected Result:
@@ -49,14 +49,16 @@ This will start the connection between the Leap controller to the Drone.
  - Move your hand (5 fingers extended) back from the hover position of the Leap controller. (The drone moves at a constant speed, there is no correlation between how far forward your hand is and the speed of the drone)
 
 ##### TURN LEFT
- - While in the hover position simply tuck your thumb in from behind your hand. Only your index, middle, ring, and pinky finger should be extended when rotating left
+ - Move your hand (5 fingers extended) left from the hover position of the Leap controller. (The drone moves at a constant speed, there is no correlation between how far forward your hand is and the speed of the drone)
 
 ##### TURN RIGHT
- - While in the hover position simply clench your pinky and ring finger down. Only your thumb, index and middle finger should be extended when rotating right.
+ - Move your hand (5 fingers extended) right from the hover position of the Leap controller. (The drone moves at a constant speed, there is no correlation between how far forward your hand is and the speed of the drone)
 
 ##### ROTATE LEFT
+ - While in the hover position simply clench your thumb in . Only your index, middle, ring, and pinky finger should be extended when rotating left.
 
 ##### ROTATE RIGHT
+ - While in the hover position simply clench your pinky and ring finger down. Only your thumb, index and middle finger should be extended when rotating right.
 
 ##### Coming soon:
  - UP and DOWN
