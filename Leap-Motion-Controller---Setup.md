@@ -1,7 +1,7 @@
 # Leap Motion Documentation
 
-### LEAP Motion Control
-EXPLAIN LEAP
+### LEAP Motion Controller
+A Leap Motion Controller is a mouse that senses your hands, fingers, and gestures in 3D space and allows a user to feel a sense of virtual and augmented reality. This can be bought [here](http://store-us.leapmotion.com/).
 
 ### Virtual Environment
 You will first need to set up a virtual environment to install the dependencies that this project requires. You can then run ```pip install -r requirements.txt```. This will automatically install all the python dependencies.  
