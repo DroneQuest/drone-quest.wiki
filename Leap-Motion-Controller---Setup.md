@@ -1,5 +1,5 @@
 # Leap Motion Documentation
-
+***
 ### LEAP Motion Controller
 A Leap Motion Controller is a mouse that senses your hands, fingers, and gestures in 3D space and allows a user to feel a sense of virtual and augmented reality. This can be bought [here](http://store-us.leapmotion.com/).
 
