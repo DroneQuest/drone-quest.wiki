@@ -11,15 +11,8 @@ The public DroneQuest github organization is located [here](https://github.com/D
 
 ### Launch Server
 Once you have connected your drone to the wifi, you can start the server that connect to the drone by running the following commands. 
-
-- Mac OSX:
 ```
 $ pip install .
-$ droneserve
-```
-
-- Windows Systems:
-```
 $ droneserve
 ```
 
@@ -39,3 +32,36 @@ $ startleap
 This will start the connection between the Leap controller to the Drone.
 
 ### How to use controller?
+
+##### TAKEOFF
+ - Make a fist and move upward away from the Leap controller. The drone will not take off if your hand is not in a fist. It’s important that you pull up at a rate greater than ```1000 mm/sec.``` 
+
+##### LAND
+ - Make a fist and move down towards the Leap controller. It’s important that you push down at a rate greater than ```1000 mm/sec.```
+
+##### Hover
+ - To hover, simply hold your hand (5 fingers extended) over the middle of the Leap controller. It’s important to know that the drone will hover if you move your hand away.
+
+##### FORWARD
+ - Move your hand (5 fingers extended) to the front from the hover position of the Leap controller. (The drone moves at a constant speed, there is no correlation between how far forward your hand is and the speed of the drone)
+
+##### BACKWARD
+ - Move your hand (5 fingers extended) back from the hover position of the Leap controller. (The drone moves at a constant speed, there is no correlation between how far forward your hand is and the speed of the drone)
+
+##### TURN LEFT
+ - While in the hover position simply tuck your thumb in from behind your hand. Only your index, middle, ring, and pinky finger should be extended when rotating left
+
+##### TURN RIGHT
+ - While in the hover position simply clench your pinky and ring finger down. Only your thumb, index and middle finger should be extended when rotating right.
+
+##### ROTATE LEFT
+
+##### ROTATE RIGHT
+
+##### Coming soon:
+o	UP and DOWN
+o	Functionality to give the drone two commands at once. (i.e. FORWARD and TURN LEFT)
+
+Tips:
+-	If you move your hand away from the controller, the drone will simply hover.
+-	It helps to move left/right and forward/backward if you image the leap is divided into 3x3 grid. 
