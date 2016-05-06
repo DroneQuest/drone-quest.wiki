@@ -59,9 +59,9 @@ This will start the connection between the Leap controller to the Drone.
 ##### ROTATE RIGHT
 
 ##### Coming soon:
-o	UP and DOWN
-o	Functionality to give the drone two commands at once. (i.e. FORWARD and TURN LEFT)
+ - UP and DOWN
+ - Functionality to give the drone two commands at once. (i.e. FORWARD and TURN LEFT)
 
 Tips:
--	If you move your hand away from the controller, the drone will simply hover.
--	It helps to move left/right and forward/backward if you image the leap is divided into 3x3 grid. 
+ - If you move your hand away from the controller, the drone will simply hover.
+ - It helps to move left/right and forward/backward if you image the leap is divided into 3x3 grid. 
